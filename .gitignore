@@ -1,0 +1,9 @@
+﻿bin/
+obj/
+.idea/
+.vs/
+.dotnet/
+*.user
+*.suo
+*.db-shm
+*.db-wal
